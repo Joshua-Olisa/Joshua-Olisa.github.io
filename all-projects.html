@@ -16,24 +16,69 @@
   </head>
   <body>
 
-      <nav>
-        <a href="index.html" class="logo"><span>Joshua Olisa</span></a>
+    <nav>
+      <div class="div1">
+        <a href="#" class="logo"><p>Joshua Olisa</p></a>
+      </div>
 
-        <ul class="links">
-          <a href="index.html#home">Home</a>
-          <a href="index.html#about">About</a>
-          <a href="index.html#projects">Projects</a>
-          <a href="#" onclick="window.open('./Resume.pdf')" class="resume-link">Resume</a>
-        </ul>
+      <div class="div2"> 
+        <div class="nav-links">
+          <ul class="links">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="#" onclick="window.open('./Resume.pdf')" class="resume-link">Resume</a>
+          </ul>
+        </div>
+        
+        <div class="nav-actions">
+          <svg
+              class="icon contact-icon"
+              viewBox="0 0 24 24"
+              onclick="openContactModal()"
+          >
+            <path d="M4 7.00005L10.2 11.65C11.2667 12.45 12.7333 12.45 13.8 11.65L20 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="3" y="5" width="18" height="14" rx="2" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          
+          <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              onclick="location.href='https://www.linkedin.com/in/joshua-olisa-emodoh/'"
+          >
+            <path d="M18.72 3.99997H5.37C5.19793 3.99191 5.02595 4.01786 4.86392 4.07635C4.70189 4.13484 4.55299 4.22471 4.42573 4.34081C4.29848 4.45692 4.19537 4.59699 4.12232 4.75299C4.04927 4.909 4.0077 5.07788 4 5.24997V18.63C4.01008 18.9901 4.15766 19.3328 4.41243 19.5875C4.6672 19.8423 5.00984 19.9899 5.37 20H18.72C19.0701 19.9844 19.4002 19.8322 19.6395 19.5761C19.8788 19.32 20.0082 18.9804 20 18.63V5.24997C20.0029 5.08247 19.9715 4.91616 19.9078 4.76122C19.8441 4.60629 19.7494 4.466 19.6295 4.34895C19.5097 4.23191 19.3672 4.14059 19.2108 4.08058C19.0544 4.02057 18.8874 3.99314 18.72 3.99997ZM9 17.34H6.67V10.21H9V17.34ZM7.89 9.12997C7.72741 9.13564 7.5654 9.10762 7.41416 9.04768C7.26291 8.98774 7.12569 8.89717 7.01113 8.78166C6.89656 8.66615 6.80711 8.5282 6.74841 8.37647C6.6897 8.22474 6.66301 8.06251 6.67 7.89997C6.66281 7.73567 6.69004 7.57169 6.74995 7.41854C6.80986 7.26538 6.90112 7.12644 7.01787 7.01063C7.13463 6.89481 7.2743 6.80468 7.42793 6.74602C7.58157 6.68735 7.74577 6.66145 7.91 6.66997C8.07259 6.66431 8.2346 6.69232 8.38584 6.75226C8.53709 6.8122 8.67431 6.90277 8.78887 7.01828C8.90344 7.13379 8.99289 7.27174 9.05159 7.42347C9.1103 7.5752 9.13699 7.73743 9.13 7.89997C9.13719 8.06427 9.10996 8.22825 9.05005 8.3814C8.99014 8.53456 8.89888 8.6735 8.78213 8.78931C8.66537 8.90513 8.5257 8.99526 8.37207 9.05392C8.21843 9.11259 8.05423 9.13849 7.89 9.12997ZM17.34 17.34H15V13.44C15 12.51 14.67 11.87 13.84 11.87C13.5822 11.8722 13.3313 11.9541 13.1219 12.1045C12.9124 12.2549 12.7546 12.4664 12.67 12.71C12.605 12.8926 12.5778 13.0865 12.59 13.28V17.34H10.29V10.21H12.59V11.21C12.7945 10.8343 13.0988 10.5225 13.4694 10.3089C13.84 10.0954 14.2624 9.98848 14.69 9.99997C16.2 9.99997 17.34 11 17.34 13.13V17.34Z"/>
+          </svg>
 
-        <i class='bx bx-menu-alt-right' id="menu"></i>
+          <svg
+              class="icon"
+              viewBox="0 0 20 20"
+              onclick="location.href='https://github.com/Joshua-Olisa'"
+          >
+            <g stroke="none" stroke-width="1" fill-rule="evenodd">
+              <g transform="translate(-140.000000, -7559.000000)">
+                <g transform="translate(56.000000, 160.000000)">
+                  <path d="M94,7399 C99.523,7399 104,7403.59 104,7409.253 C104,7413.782 101.138,7417.624 97.167,7418.981 C96.66,7419.082 96.48,7418.762 96.48,7418.489 C96.48,7418.151 96.492,7417.047 96.492,7415.675 C96.492,7414.719 96.172,7414.095 95.813,7413.777 C98.04,7413.523 100.38,7412.656 100.38,7408.718 C100.38,7407.598 99.992,7406.684 99.35,7405.966 C99.454,7405.707 99.797,7404.664 99.252,7403.252 C99.252,7403.252 98.414,7402.977 96.505,7404.303 C95.706,7404.076 94.85,7403.962 94,7403.958 C93.15,7403.962 92.295,7404.076 91.497,7404.303 C89.586,7402.977 88.746,7403.252 88.746,7403.252 C88.203,7404.664 88.546,7405.707 88.649,7405.966 C88.01,7406.684 87.619,7407.598 87.619,7408.718 C87.619,7412.646 89.954,7413.526 92.175,7413.785 C91.889,7414.041 91.63,7414.493 91.54,7415.156 C90.97,7415.418 89.522,7415.871 88.63,7414.304 C88.63,7414.304 88.101,7413.319 87.097,7413.247 C87.097,7413.247 86.122,7413.234 87.029,7413.87 C87.029,7413.87 87.684,7414.185 88.139,7415.37 C88.139,7415.37 88.726,7417.2 91.508,7416.58 C91.513,7417.437 91.522,7418.245 91.522,7418.489 C91.522,7418.76 91.338,7419.077 90.839,7418.982 C86.865,7417.627 84,7413.783 84,7409.253 C84,7403.59 88.478,7399 94,7399"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
 
-        <button class="nav-btn" onclick="openContactModal()">Contact Me</button>
-
-      </nav>
+      <i class='bx bx-menu-alt-right' id="menu"></i>
+    </nav>
 
       <section id="all-projects">
-        <h1 class="header"><span>My Projects</span></h1>
+        <div class = "projects-header-container">
+          <svg 
+            class="back-to-home-btn" 
+            viewBox="-0.77 -0.77 39.81 39.81"
+            onclick="location.href='index.html'"
+          >
+            <path d="M20.621,10.484V5.84c0-0.808-0.458-1.548-1.181-1.909c-0.722-0.359-1.589-0.279-2.236,0.206 l-9.486,7.147c-0.677,0.292-1.117,0.67-1.401,1.058l-5.468,4.119C0.312,16.866-0.003,17.501,0,18.173 c0.002,0.673,0.322,1.305,0.862,1.706l16.355,12.133c0.646,0.48,1.51,0.554,2.23,0.191c0.72-0.362,1.174-1.1,1.174-1.905v-5.517 c0.013,0,0.025,0,0.038,0c3.842,0,10.687,1.089,13.366,8.386c0.311,0.846,1.116,1.397,2.001,1.397c0.079,0,0.157-0.004,0.236-0.013 c0.975-0.108,1.751-0.868,1.88-1.84c0.052-0.394,1.208-9.682-4.461-16.23C30.621,12.948,26.235,10.935,20.621,10.484z M20.659,20.515c-1.443,0-2.379,0.132-2.482,0.146c-1.046,0.154-1.822,1.053-1.822,2.111v3.287l-10.66-7.907l3.555-2.678 c0.136-0.104,0.259-0.222,0.365-0.351c0.155-0.068,0.301-0.152,0.437-0.254l6.303-4.75v2.401c0,1.168,0.939,2.119,2.108,2.134 c5.345,0.063,9.374,1.61,11.975,4.6c1.442,1.658,2.314,3.602,2.835,5.469C28.923,21.038,23.424,20.515,20.659,20.515z" />
+          </svg>
+          <h1 class="all-projects-header">Projects</h1>
+        </div>
         <p class="projects-subtitle">Here are some of the projects that I have worked on so far.</p>
 
         <div class="all-projects-grid">
@@ -51,10 +96,10 @@
           DELETE ROW TO MAKE VISIBLE --> 
 
           <!-- Project 6 -->
-          <div class="project-grid-item">
+          <div class="projects-grid-item">
             <a href="https://github.com/Joshua-Olisa/Natural-Language-Text-Processing-Analysis-Airline-Review-NLP" class="box" target="_blank">
               <img src="NLP-in-Artificial-Intelligence.jpg" alt="Natural Language Processing Project">
-              <h1><span>Natural Language Text Processing Analysis Airline Review</span></h1>
+              <h1>Natural Language Text Processing Analysis Airline Review</h1>
               <p>An end-to-end NLP pipeline that web-scrapes and cleans airline reviews, applies tokenization and lemmatization, then generates word clouds and frequency analyses. 
                 It uses VADER for sentiment scoring and Gensim LDA for topic modeling to deliver visuals and actionable insights.
               </p>
@@ -62,10 +107,10 @@
           </div>
 
           <!-- Project 5 -->
-          <div class="project-grid-item">
+          <div class="projects-grid-item">
             <a href="https://github.com/Joshua-Olisa/Customer-Segementation-Using-K-Means-Clustering" class="box" target="_blank">
               <img src="4445-scaled-4.jpg" alt="Predictive Modeling Project">
-              <h1><span>Predictive Modeling of Airline Customer Bookings Using Ensemble and Gradient-Boosting ML Algorithms</span></h1>
+              <h1>Predictive Modeling of Airline Customer Bookings Using Ensemble and Gradient-Boosting ML Algorithms</h1>
               <p>The aim was to produce a robust predictive model that can identify booking events (the positive class) with strong recall while balancing precision to reduce false positives,
                 demonstrate preprocessing strategies and modelling techniques suitable for imbalanced classification problems and
                 to provide actionable insights and recommendations that could inform a production-ready model or a business decision-making process.
@@ -74,10 +119,10 @@
           </div>
 
           <!-- Project 4 -->
-          <div class="project-grid-item">
+          <div class="projects-grid-item">
             <a href="https://github.com/Joshua-Olisa/Customer-Segementation-Using-K-Means-Clustering" class="box" target="_blank">
               <img src="cust-seg.png" alt="Customer Segmentation Project">
-              <h1><span>Customer Segmentation Using K-Means Clustering</span></h1>
+              <h1>Customer Segmentation Using K-Means Clustering</h1>
               <p>The main goal is to identify the most important shopping groups based on income, age, spending score and 
                 provide recommendations to the marketing team
                 to help develop a tailored strategy for different customer groups
@@ -86,10 +131,10 @@
           </div>
 
           <!-- Project 3 -->
-          <div class="project-grid-item">
+          <div class="projects-grid-item">
             <a href="https://github.com/Joshua-Olisa/Bank-Customer-Churn--Analysis-Insights-and-Strategic-Recommendations" class="box" target="_blank">
               <img src="churn.jpeg" alt="Bank Customer Churn Analysis">
-              <h1><span>Bank Customer Churn Analysis Insights and Strategic Recommendations</span></h1>
+              <h1>Bank Customer Churn Analysis Insights and Strategic Recommendations</h1>
               <p>This project performs an exploratory analysis on a bank's customer dataset to reveal the main drivers of attrition. 
                 By examining demographics, account balances, satisfaction scores, and regional trends, it uncovers patterns and provides data-backed recommendations for improving customer retention.
               </p>
@@ -97,10 +142,10 @@
           </div>
 
           <!-- Project 2 -->
-          <div class="project-grid-item">
+          <div class="projects-grid-item">
             <a href="https://github.com/Joshua-Olisa/Data-Driven-Retail-Decisions-Store-Performance-Customer-Behavior-Analysis-" class="box" target="_blank">
               <img src="Customer-Behavior.png" alt="Customer Behavior Analysis">
-              <h1><span>Customer Behavior Analysis: Data Driven Retail Decisions Store Performance</span></h1>
+              <h1>Customer Behavior Analysis: Data Driven Retail Decisions Store Performance</h1>
               <p>A full-cycle retail analytics project that ingests customer transaction data to uncover purchasing behaviors, identify sales drivers, and visualize performance trends. 
                 It defines control store metrics to evaluate trial layouts, leveraging Python and SQL for deep analysis and Tableau for interactive dashboards.
               </p>
@@ -108,10 +153,10 @@
           </div>
 
           <!-- Project 1 -->
-          <div class="project-grid-item">
+          <div class="projects-grid-item">
             <a href="https://github.com/Joshua-Olisa/Bellabeat-Case-Study-Google-Data-Analytics-Capstone" class="box" target="_blank">
               <img src="bellabeat3809.jpg" alt="BellaBeat Data Analysis">
-              <h1><span>BellaBeat Data Analysis Capstone Project</span></h1>
+              <h1>BellaBeat Data Analysis Capstone Project</h1>
               <p>This project uses Fitbit fitness tracker data to explore how users engage with their devices. Conducted as part of the Google Data Analytics Capstone, 
                 it applies SQL for data preparation and Tableau for visualization to identify patterns that can inform Bellabeat's marketing strategy.
               </p>
@@ -120,10 +165,18 @@
         
         </div>
         
-        <div class="btn-container-project">
-            <button class="btn btn-color-1p" onclick="window.open('https://github.com/Joshua-Olisa?tab=repositories', '_blank')">
-              <img src="./github.png" alt="GitHub logo" class="github-icon" />
-            More on GitHub
+        <div class="btn-project-container">
+            <button class="btn more-project" onclick="window.open('https://github.com/Joshua-Olisa?tab=repositories', '_blank')">
+              <svg class="github-icon" viewBox="0 0 20 20">
+                <g stroke="none" stroke-width="1" fill-rule="evenodd">
+                  <g transform="translate(-140.000000, -7559.000000)">
+                    <g transform="translate(56.000000, 160.000000)">
+                      <path d="M94,7399 C99.523,7399 104,7403.59 104,7409.253 C104,7413.782 101.138,7417.624 97.167,7418.981 C96.66,7419.082 96.48,7418.762 96.48,7418.489 C96.48,7418.151 96.492,7417.047 96.492,7415.675 C96.492,7414.719 96.172,7414.095 95.813,7413.777 C98.04,7413.523 100.38,7412.656 100.38,7408.718 C100.38,7407.598 99.992,7406.684 99.35,7405.966 C99.454,7405.707 99.797,7404.664 99.252,7403.252 C99.252,7403.252 98.414,7402.977 96.505,7404.303 C95.706,7404.076 94.85,7403.962 94,7403.958 C93.15,7403.962 92.295,7404.076 91.497,7404.303 C89.586,7402.977 88.746,7403.252 88.746,7403.252 C88.203,7404.664 88.546,7405.707 88.649,7405.966 C88.01,7406.684 87.619,7407.598 87.619,7408.718 C87.619,7412.646 89.954,7413.526 92.175,7413.785 C91.889,7414.041 91.63,7414.493 91.54,7415.156 C90.97,7415.418 89.522,7415.871 88.63,7414.304 C88.63,7414.304 88.101,7413.319 87.097,7413.247 C87.097,7413.247 86.122,7413.234 87.029,7413.87 C87.029,7413.87 87.684,7414.185 88.139,7415.37 C88.139,7415.37 88.726,7417.2 91.508,7416.58 C91.513,7417.437 91.522,7418.245 91.522,7418.489 C91.522,7418.76 91.338,7419.077 90.839,7418.982 C86.865,7417.627 84,7413.783 84,7409.253 C84,7403.59 88.478,7399 94,7399"/>
+                    </g>
+                  </g>
+                </g>
+              </svg>
+              More on GitHub
             </button>
         </div>
       </section>
