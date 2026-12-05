@@ -27,27 +27,65 @@ nav{
   backdrop-filter: blur(10px);
   z-index: 1000;
 }
-ul{
-  display: flex;
-  align-items: center;
-  gap: 3em;
-}
-nav ul a{
-  color: white;
-  opacity: 0.7;
-  transition: 0.2s ease-in-out;
-}
-nav ul a:hover{
-  opacity: 1;
+.div1{
+  flex-shrink: 0;
 }
 .logo{
-  font-size: 2em;
+  font-size: 1.7em;
   color: white;
   font-weight: 800;
   opacity: 0.8;
   transition: 0.2s ease-in-out;
 }
 .logo:hover{
+  opacity: 1;
+}
+.div2{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex:1;
+  margin-left: 2em;
+}
+.nav-links{
+  display: flex;
+  align-items: center;
+}
+.links{
+  display: flex;
+  align-items: center;
+  gap: 1.5em;
+}
+.links a{
+  color: white;
+  opacity: 0.7;
+  transition: 0.2s ease-in-out;
+}
+.links a:hover{
+  opacity: 1;
+}
+.nav-actions{
+  display: flex;
+  align-items: center;
+  gap: 1.5em;
+}
+.nav-actions .icon {
+  height: 1.8em;
+  width: auto;
+  cursor: pointer;
+  fill: currentColor;
+  color: white;
+  opacity: 0.8;
+  transition: 0.2s ease-in-out;
+}
+.nav-actions .icon:hover{
+  opacity: 1;
+}
+.nav-actions .icon.contact-icon{
+  fill: none;
+  stroke: currentColor;
+}
+.nav-actions .icon.contact-icon:hover{
   opacity: 1;
 }
 .nav-btn{
@@ -87,11 +125,7 @@ nav ul a:hover{
   border: 2px solid rgba(15, 15, 15, 0.8);
   color: var(--background);
 }
-span{
-  background: linear-gradient( to right, #6cff52,#3ec5ff);
-  background-clip: text;
-  color: transparent;
-}
+
 #menu{
   color: white;
   font-size: 3em;
@@ -99,14 +133,14 @@ span{
 }
 section{
   min-height: 100vh;
-  padding: 5% 15%;
+  padding: 5% 10%;
 } 
 #home{
   display: flex;
   justify-content: center;
+  padding: 7% 10% 0% 10%;
   gap: 5rem;
-  height: 80vh;
-  margin-top: 80px;
+  height: 30vh;
 }
 .Profile-container {
   display: flex;
@@ -159,20 +193,9 @@ section{
   text-align: center;
   margin-bottom: 0.3em;
   white-space: nowrap;
-}
-#socials-container {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 1em;
-  gap: 1rem;
+  color: #3ec5ff;
 }
 
-/* ICONS */
-
-.icon {
-  cursor: pointer;
-  height: 2.5em;
-}
 
 /* BUTTONS */
 
@@ -226,13 +249,37 @@ section{
 }
 
 #about{
-  margin-top: 25px;
   padding: 10%;
   background-color: var(--second-background);
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 5em;
+  gap: 3em;
+}
+.about-box{
+  display: flex;
+  flex-direction: column;
+  text-align: justify;
+  gap: 1.5em;
+}
+.about-title{
+  color: #3ec5ff;
+}
+.about-box h1{
+  font-size: 3rem;
+}
+.about-box h2{
+  font-size: 2.5rem;
+}
+.about-info p {
+  font-size: 1em;
+  color: white;
+  opacity: 0.8;
+  line-height: 1.8;
+}
+.about-box p{
+  color: white; 
+  opacity: 0.8;
 }
 #about img{
   width: 25vw;
@@ -241,32 +288,16 @@ section{
   transform: translateX(100px);
   transition: all 0.8s ease-out;
 }
-
 #about img.animate {
   opacity: 1;
   transform: translateX(0);
 }
-.about-box{
-  display: flex;
-  flex-direction: column;
-  text-align: left;
-  gap: 1.5em;
-}
 
-.about-box h1{
-  font-size: 3em;
+.skill-icon{
+  color: #3ec5ff;
 }
-
-.about-info p {
-  font-size: 1em;
+.skill-text{
   color: white;
-  opacity: 0.8;
-  line-height: 1.8;
-}
-
-.about-box p{
-  color: white; 
-  opacity: 0.8;
 }
 .skills{
   display: flex;
@@ -274,7 +305,7 @@ section{
   gap: 10em;
 }
 .skills ul{
-  font-size: 1.3em;
+  font-size: 1.35em;
   font-weight: 500;
   display: flex;
   flex-direction: column;
@@ -283,30 +314,28 @@ section{
   align-items: baseline;
   gap: 1.2em;
 }
-.skill ul li span{
+.skills ul li span{
   display: flex;
   gap: 0.5em;
   align-items: center;
-  font-size: 1.5em;
   transition: 0.3s ease-in-out;
 }
 .skills ul li:hover{
-  transform: translateX(10px); 
+  transform: translateX(15px); 
 }
-.skill ul li i{
+.skills ul li i{
   font-size: 1.2em;
 }
-.about-box h2{
-  font-size: 2.5em;
-}
+
 #projects{
   background-color: var(--background);
   padding: 5% 10%;
 }
-.header{
+.project-header{
   text-align: center;
-  font-size: 5em;
-  margin: 0.2em 0 0.4em 0;
+  font-size: 4em;
+  margin: 0.3em 0px 0.4em;
+  color: #3ec5ff;
 }
 .project-container{
   position: relative;
@@ -327,15 +356,15 @@ section{
 
 .carousel-item img {
   width: 100%;
+  min-width: 25px;
   height: 200px; /* Fixed height for images */
   object-fit: cover;
   border-radius: 0.5em;
-  margin-bottom: 1rem;
 }
 
 .carousel-item h1 {
   font-size: 1.5em;
-  color: white;
+  color: #3ec5ff;
   margin: 0;
   font-weight: 600;
   white-space: nowrap;
@@ -398,7 +427,10 @@ section{
   display: flex;
   justify-content: center;
   gap: 0.5em;
-  margin-top: 2em;
+  padding-top: 1em;
+  padding-bottom: 1em;
+  margin-top: 1em;
+  margin-bottom: 1em;
 }
 
 .indicator {
@@ -426,28 +458,20 @@ section{
   color: white;
   cursor: pointer;
   transition: 0.3s ease-in-out;
-  height: 100%;
+  height: 95%;
   min-height: 400px;
   width: 100%;
 }
 .box:hover{
   border: 3px solid rgb(100, 100, 100);
 }
-.box p{
-  opacity: 0.8;
-}
-.box h1{
-  font-size: 2em;
-}
-.box img{
-  min-width: 25px;
-  border-radius: 0.5em;
-}
+
 
 .btn-container-project{
   display: flex;
   justify-content: center;
-  margin: 1.5em;
+  margin: 1.1em;
+  padding: 1%;
 }
 
 .btn-color-1p {
@@ -468,14 +492,6 @@ section{
   color: var(--background);
 }
 
-.btn-container-project{
-  gap: 1em;
-}
-
-#contact{
-  background-color: var(--second-background);
-  height: 8vh;
-}
 .socials-info-container{
   margin: 0.2em;
 }
@@ -500,7 +516,8 @@ section{
   opacity: 1;
 }
 footer{
-  padding: 1rem;
+  border: 20px solid transparent;
+  background-color: var(--second-background);
   text-align: center;
   color: white;
 }
@@ -508,21 +525,41 @@ footer{
 /* All Projects Page Styles */
 #all-projects {
   background-color: var(--background);
-  padding: 5% 3% 2% 3%;
+  padding: 5% 3% 1% 3%;
   min-height: 100vh;
 }
-
-.projects-subtitle {
-  text-align: center;
+.projects-header-container {
+  display: inline-flex;
+  align-items: center;
+}
+.all-projects-header{
+  font-size: 2em;
+  margin: 0;
   color: white;
+  line-height: 1.3;
+}
+.projects-subtitle {
+  text-align: left;
+  color: white; 
   opacity: 0.8;
   font-size: 1.2em;
-  margin-bottom: 3em;
-  max-width: 800px;
-  margin-left: auto;
-  margin-right: auto;
+  margin-left: 2em;
+  border: 0.5em  solid transparent;
+  padding: .5em 0 .5em 0em;
 }
-
+.back-to-home-btn {
+  width: 2em; /* Adjust size of the SVG icon */
+  height: 2em;
+  margin-right: 0.9em; /* Space between the icon and the header */
+  cursor: pointer;
+  fill: currentColor; /* Use current text color for the icon */
+  color: #3ec5ff; /* Set the color of the icon */
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.back-to-home-btn:hover {
+  transform: scale(1.45); /* Slightly enlarge the icon on hover */
+  opacity: 0.8; /* Slightly reduce opacity on hover */
+}
 .all-projects-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -531,11 +568,11 @@ footer{
   margin: 0 auto;
 }
 
-.project-grid-item {
+.projects-grid-item {
   width: 100%;
 }
 
-.project-grid-item .box{
+.projects-grid-item .box{
   border: 3px solid rgb(49,49,49);
   border-radius: 0.5em;
   display: flex;
@@ -549,25 +586,26 @@ footer{
   cursor: pointer;
   transition: 0.3s ease-in-out;
   height: 100%;
-  min-height: 400px;
+  min-height: 100px;
   width: 100%;
 }
 
-.project-grid-item .box:hover{
+.projects-grid-item .box:hover{
   border: 3px solid rgb(100, 100, 100);
 }
 
-.project-grid-item .box img {
+.projects-grid-item .box img {
   width: 100%;
   height: 250px;
   object-fit: cover;
   border-radius: 0.5em;
-  margin-bottom: 1.5rem;
 }
 
-.project-grid-item .box h1 {
+.projects-grid-item .box h1 {
   font-size: 1.5em;
+  margin-top: 1rem;
   margin-bottom: 1rem;
+  color: white;
   line-height: 1.3;
   white-space: normal;
   overflow: visible;
@@ -575,7 +613,7 @@ footer{
   height: auto;
 }
 
-.project-grid-item .box p {
+.projects-grid-item .box p {
   font-size: 1em;
   line-height: 1.6;
   opacity: 0.8;
@@ -585,15 +623,13 @@ footer{
   -webkit-box-orient: unset;
   overflow: visible;
 }
-
-
-.btn-container-project{
+.btn-project-container{
   display: flex;
   justify-content: center;
-  margin: 1.0em;
+  margin: .5em;
+  padding: 1%;
 }
-
-.btn-color-1p {
+.more-project {
   background: rgb(53, 53, 53);
   color: white;
   border: rgb(53, 53, 53) 0.1rem solid;
@@ -604,17 +640,18 @@ footer{
   padding: 10px 10px;         /* adjust padding as needed */
   gap: 8px;                   /* space between icon and text */
 }
-
-.btn-color-1p:hover {
+.github-icon{
+  height: 1.1em;
+  width: auto;
+  fill: currentColor;
+  transition: 0.2s ease-in-out;
+}
+.more-project:hover {
   cursor: pointer;
   background: white;  
   color: var(--background);
 }
 
-.btn-container-project{
-  gap: 1em;
-  padding: 1% 0%;
-}
 
 /* Mobile Responsive for All Projects Page */
 @media(max-width: 968px) {
@@ -632,15 +669,15 @@ footer{
     margin-bottom: 2em;
   }
 
-  .project-grid-item .box {
+  .projects-grid-item .box {
     min-height: 450px;
   }
 
-  .project-grid-item .box img {
+  .projects-grid-item .box img {
     height: 200px;
   }
 
-  .project-grid-item .box h1 {
+  .projects-grid-item .box h1 {
     font-size: 1.4em;
   }
 }
@@ -658,16 +695,16 @@ footer{
     gap: 1.5rem;
   }
 
-  .project-grid-item .box {
+  .projects-grid-item .box {
     min-height: 400px;
     padding: 1.2em;
   }
 
-  .project-grid-item .box h1 {
+  .projects-grid-item .box h1 {
     font-size: 1.3em;
   }
 
-  .project-grid-item .box p {
+  .projects-grid-item .box p {
     font-size: 0.95em;
   }
 }
@@ -686,20 +723,20 @@ footer{
     gap: 1.2rem;
   }
 
-  .project-grid-item .box {
+  .projects-grid-item .box {
     min-height: 350px;
     padding: 1em;
   }
 
-  .project-grid-item .box img {
+  .projects-grid-item .box img {
     height: 180px;
   }
 
-  .project-grid-item .box h1 {
+  .projects-grid-item .box h1 {
     font-size: 1.2em;
   }
 
-  .project-grid-item .box p {
+  .projects-grid-item .box p {
     font-size: 0.9em;
     line-height: 1.5;
   }
@@ -805,10 +842,13 @@ footer{
   }
   
   #socials-container .icon {
-    height: 2em; /* Adjust icon size for mobile */
+    height: 1.5em; /* Adjust icon size for mobile */
+    opacity: 0.8; /* Slightly increase opacity for better visibility */
     width: auto; /* Maintain aspect ratio */
   }
-
+  #socials-container .icon:hover{
+    opacity: 1;
+  }
   #about{
     flex-direction: column;
     padding: 8em 8%;
@@ -1082,6 +1122,8 @@ footer{
 
 .contact-form-container h2 {
   text-align: center;
+  color: white;
+  opacity: 0.8;
   font-size: 2.5em;
   margin-bottom: 0.5em;
 }
